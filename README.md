@@ -1,14 +1,30 @@
-CARA MENJALANKAN PROJECT LOGIN APP (JWTTOKEN)
+# Login App (JWT Token)
 
-1. nyalakan server php, masuk ke folder backend, buka terminal lalu ketik : php -S localhost:80
-2. masuk ke folder frontend-vue, buka terminal, lalu ketikkan npm install
-3. masih pada terminal di folder frontend-vue, ketikkan npm run dev untuk menjalankan vue
-4. buka project vue pada url http://localhost:5173/
-5. untuk credential login :
+## Cara Menjalankan Project
 
-- username : admin
-- password : 123
+1. Nyalakan server PHP, kemudian masuk ke folder **backend**.  
+   Buka terminal dan jalankan perintah berikut:
+   ```bash
+   php -S localhost:80
+   ```
+2. Masuk ke folder frontend-vue, lalu buka terminal dan install dependency:
+   ```bash
+   npm install
+   ```
+3. Masih di folder frontend-vue, jalankan aplikasi Vue dengan perintah:
+   ```bash
+   npm run dev
+   ```
+4. Buka aplikasi melalui browser pada url berikut:
+   ```bash
+   http://localhost:5173/
+   ```
 
-6. setelah berhasil login, terdapat tombol ambil data (untuk me-request data), dan terdapat tombol keluar, untuk logout
+## Credential Login
 
-nb : mohon maaf, meskipun pada perintah terdapat keterangan untuk tidak perlu melakukan styling pada halaman login, tapi saya lakukan styling agar tetap terlihat rapi dan bagus
+- username: admin
+- password: 123
+
+## Catatan
+
+Meskipun pada instruksi awal terdapat keterangan bahwa tidak perlu melakukan styling pada halaman login, halaman tetap diberikan styling agar tampilan terlihat lebih rapi dan nyaman digunakan.
