@@ -7,11 +7,11 @@
    ```bash
    php -S localhost:80
    ```
-2. Masuk ke folder frontend-vue, lalu buka terminal dan install dependency:
+2. Masuk ke folder **frontend-vue**, lalu buka terminal dan install dependency:
    ```bash
    npm install
    ```
-3. Masih di folder frontend-vue, jalankan aplikasi Vue dengan perintah:
+3. Masih di folder **frontend-vue**, jalankan aplikasi Vue dengan perintah:
    ```bash
    npm run dev
    ```
