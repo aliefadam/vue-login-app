@@ -2,7 +2,7 @@
 
 ## Cara Menjalankan Project
 
-1. Nyalakan server PHP, kemudian masuk ke folder **backend**.  
+1. Menyalakan server PHP, dengan cara masuk ke folder **backend**.  
    Buka terminal dan jalankan perintah berikut:
    ```bash
    php -S localhost:80
